@@ -1,6 +1,8 @@
 
 # 🌍 European Cost of Living & Affordability Analytics
 
+**Live Dashboard:** [Explore the Interactive Dashboard](https://european-cost-of-living-analytics.streamlit.app)
+
 An end-to-end data analytics project exploring the relationship
 between consumer price levels, net earnings, and purchasing
 power across European countries using official Eurostat data.

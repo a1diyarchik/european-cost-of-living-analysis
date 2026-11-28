@@ -1,0 +1,27 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Generated database
+database/*.db

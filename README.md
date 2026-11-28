@@ -217,23 +217,23 @@ The Streamlit dashboard includes five sections.
 
 ### 1. Overview
 
-![Overview](screenshots/01_overview.png)
+![Overview](screenshots/overview.png)
 
 ### 2. Income and Purchasing Power
 
-![Purchasing Power](screenshots/02_purchasing_power.png)
+![Purchasing Power](screenshots/purchasing_power.png)
 
 ### 3. Historical Trends
 
-![Historical Trends](screenshots/03_historical_trends.png)
+![Historical Trends](screenshots/historical_trends.png)
 
 ### 4. Consumer Prices
 
-![Consumer Prices](screenshots/04_consumer_prices.png)
+![Consumer Prices](screenshots/consumer_prices.png)
 
 ### 5. Data Explorer
 
-![Data Explorer](screenshots/05_data_explorer.png)
+![Data Explorer](screenshots/data_explorer.png)
 
 Dashboard features include:
 
